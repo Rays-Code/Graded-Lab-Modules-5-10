@@ -1,0 +1,5 @@
+chmod +x metrics.sh
+→ Gives execution permission to the script.
+
+./metrics.sh input.txt
+→ Calculates file metrics (lines, words, characters, longest line) and stores results in output.txt.

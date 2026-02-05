@@ -1,0 +1,8 @@
+dipraj@gmail.com
+user123@yahoo.in
+invalidemail.com
+test@domain
+hello@site.org
+wrong@.com
+abc@company.co.in
+@missingusername.com

@@ -1,0 +1,8 @@
+Process ID: 5678
+Press Ctrl+C to trigger SIGINT.
+
+Caught SIGINT (Ctrl+C).
+Signal number: 2
+Program will continue running...
+
+Signal handling successfully demonstrated.

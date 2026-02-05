@@ -1,0 +1,4 @@
+invalidemail.com
+test@domain
+wrong@.com
+@missingusername.com

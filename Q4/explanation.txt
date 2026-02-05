@@ -1,0 +1,5 @@
+chmod +x emailcleaner.sh
+→ Gives execution permission to the script.
+
+./emailcleaner.sh emails.txt
+→ Executes the script and separates valid and invalid email addresses into different files.

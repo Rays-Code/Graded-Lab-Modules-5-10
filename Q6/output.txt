@@ -1,0 +1,6 @@
+File Metrics Report
+---------------------
+Total Lines: 4
+Total Words: 19
+Total Characters: 124
+Longest Line Length: 43

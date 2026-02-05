@@ -1,0 +1,6 @@
+Log Summary Report - 2025-02-05
+-----------------------------------
+Total Lines: 8
+ERROR Count: 2
+WARNING Count: 2
+INFO Count: 4

@@ -1,0 +1,10 @@
+Parent Process: PID = 4321
+Child PID = 4322
+Parent sleeping for 30 seconds...
+Child Process: PID = 4322
+Child exiting...
+
+Zombie process observed using:
+ps -el | grep Z
+
+State 'Z' confirms zombie process.

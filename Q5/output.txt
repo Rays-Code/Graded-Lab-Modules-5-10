@@ -1,0 +1,11 @@
+Directory Synchronization Report
+----------------------------------
+Files only in dirA:
+file1.txt
+file2.txt
+
+Files only in dirB:
+file3.txt
+
+Common files:
+common.txt

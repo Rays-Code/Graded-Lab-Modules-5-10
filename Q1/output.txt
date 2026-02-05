@@ -1,0 +1,2 @@
+File detected.
+      3       9      56 sample.txt

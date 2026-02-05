@@ -1,0 +1,5 @@
+chmod +x patterns.sh
+→ Grants execution permission to the script.
+
+./patterns.sh
+→ Reads input.txt and classifies words into vowels.txt, consonants.txt, and mixed.txt based on starting character.

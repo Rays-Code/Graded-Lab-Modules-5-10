@@ -1,0 +1,5 @@
+Command: chmod +x log_analyzer.sh
+Explanation: Makes the script executable.
+
+Command: ./log_analyzer.sh logfile.txt
+Explanation: The script validates file readability, counts log levels, finds most recent ERROR, and generates summary report.

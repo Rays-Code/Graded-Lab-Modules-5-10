@@ -1,0 +1,4 @@
+Linux is powerful.
+Shell scripting is useful.
+This is a sample file for testing metrics.
+Command line tools are efficient.

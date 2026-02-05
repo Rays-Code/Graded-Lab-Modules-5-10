@@ -1,0 +1,5 @@
+chmod +x bg_move.sh
+→ Gives execution permission to the script.
+
+./bg_move.sh &
+→ Runs the script in the background and moves all .txt files from testdir to backup directory.

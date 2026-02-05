@@ -1,0 +1,5 @@
+chmod +x sync.sh
+→ Gives execution permission to the script.
+
+./sync.sh
+→ Compares dirA and dirB and generates a synchronization report in output.txt.

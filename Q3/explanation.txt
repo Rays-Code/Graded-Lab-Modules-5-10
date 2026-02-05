@@ -1,0 +1,2 @@
+Command: ./validate_results.sh
+Explanation: The script reads marks.txt line by line, checks passing criteria, and counts students in each category.

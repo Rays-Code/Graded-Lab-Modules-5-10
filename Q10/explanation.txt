@@ -1,0 +1,10 @@
+gcc signals.c -o signals
+→ Compiles the C program.
+
+./signals
+→ Runs the program which registers a SIGINT handler.
+
+Ctrl+C
+→ Triggers SIGINT signal (signal number 2).
+
+The custom handler catches the signal and prevents immediate termination.

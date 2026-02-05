@@ -1,0 +1,5 @@
+Command: chmod +x analyze.sh
+Explanation: This command gives execute permission to the script.
+
+Command: ./analyze.sh sample.txt
+Explanation: The script checks if the argument is a file and displays line, word, and character count using wc.

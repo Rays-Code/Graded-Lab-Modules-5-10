@@ -1,0 +1,11 @@
+gcc zombie.c -o zombie
+→ Compiles the C program.
+
+./zombie
+→ Executes the program creating a child process.
+
+The parent does not call wait(), so when the child exits,
+it becomes a zombie until the parent finishes sleeping.
+
+ps -el | grep Z
+→ Displays zombie process with state 'Z'.

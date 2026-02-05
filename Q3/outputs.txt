@@ -1,0 +1,5 @@
+Failed in exactly one subject: John
+Failed in exactly one subject: Bob
+Passed all subjects: Alice
+Count (Failed in one): 2
+Count (Passed all): 1

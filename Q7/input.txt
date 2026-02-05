@@ -1,0 +1,10 @@
+Apple
+banana
+Orange
+grape
+Umbrella
+zebra
+123start
+#hash
+Elephant
+Tiger
